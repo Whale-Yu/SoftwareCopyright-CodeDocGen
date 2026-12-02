@@ -1,2 +1,2 @@
-flet>=0.24
+flet[all]==0.86.5
 python-docx>=1.1

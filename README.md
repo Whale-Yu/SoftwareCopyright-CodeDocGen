@@ -60,21 +60,45 @@ SC-CodeDocGen/
 
 ### 1. 环境要求
 
-- Python 3.8 或更高版本
+- Python 3.10 或更高版本
 - pip 包管理器
 
-### 2. 安装依赖
+### 2. 从 GitHub 一键安装（推荐）
 
 ```bash
-pip install -r requirements.txt
+python -m pip install --upgrade --force-reinstall --no-cache-dir "git+https://github.com/Whale-Yu/SoftwareCopyright-CodeDocGen.git@dev"
+```
+
+如果当前环境装有不兼容的 Flet 版本，pip 会按本项目声明的版本自动卸载并替换，无需手工创建虚拟环境。
+
+安装后可在任意目录启动：
+
+```bash
+sc-codedocgen
+```
+
+卸载命令：
+
+```bash
+python -m pip uninstall -y softwarecopyright-codedocgen
+```
+
+> `pip` 会安装到当前 Python 环境；如果当前是 Conda 环境，也会修改该环境中的依赖。若需要自动隔离依赖，可改用 `pipx install "git+https://github.com/Whale-Yu/SoftwareCopyright-CodeDocGen.git@dev"`。
+
+### 3. 源码运行
+
+安装依赖：
+
+```bash
+python -m pip install -r requirements.txt
 ```
 
 主要依赖：
 
-- `flet >= 0.24` — 跨平台 GUI 框架
+- `flet[all] == 0.86.5` — 跨平台 GUI 框架及桌面运行时
 - `python-docx >= 1.1` — Word 文档生成库
 
-### 3. 运行程序
+运行程序：
 
 ```bash
 python main.py

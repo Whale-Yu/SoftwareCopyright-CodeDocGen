@@ -4,3 +4,7 @@
 
 
 README-1.md
+
+build/
+dist/
+*.egg-info/

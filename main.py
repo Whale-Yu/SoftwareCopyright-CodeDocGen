@@ -52,5 +52,10 @@ def main(page: ft.Page):
     page.add(main_view)
 
 
-if __name__ == "__main__":
+def run():
+    """Launch the desktop application from the installed console command."""
     ft.run(main)
+
+
+if __name__ == "__main__":
+    run()

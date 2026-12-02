@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "softwarecopyright-codedocgen"
+version = "0.1.0"
+description = "Generate software-copyright source-code documents with a Flet desktop UI."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+    { name = "Whale-Yu" },
+]
+dependencies = [
+    "flet[all]==0.86.5",
+    "python-docx>=1.1",
+]
+
+[project.urls]
+Repository = "https://github.com/Whale-Yu/SoftwareCopyright-CodeDocGen"
+
+[project.scripts]
+sc-codedocgen = "main:run"
+
+[tool.setuptools]
+py-modules = ["main"]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["assets*", "core*", "models*", "ui*"]
+exclude = ["test*"]
+
+[tool.setuptools.package-data]
+assets = [
+    "icons/*",
+    "language_icons/icons/*",
+]
